@@ -1,0 +1,4 @@
+{"hypothesisId":"H2","location":"UserController.java:68","message":"GET /user/categories called","data":{},"timestamp":1767005348393}
+{"hypothesisId":"H2","location":"CategoryService.java:67","message":"getMainCategories called","data":{},"timestamp":1767005348394}
+{"hypothesisId":"H2","location":"CategoryService.java:71","message":"getMainCategories fetched","data":{"count":4},"timestamp":1767005348442}
+{"hypothesisId":"H2","location":"UserController.java:72","message":"Before returning response","data":{"count":4},"timestamp":1767005348442}
